@@ -61,3 +61,31 @@ figcaption {
         padding: 6px 8px;
     }
 }
+
+/* Resource pages */
+.resource-list li {
+    margin-bottom: 14px;
+}
+.resource-list .resource-note {
+    margin: 2px 0 0;
+}
+.resource-list li:target {
+    background: rgba(90, 150, 230, 0.15);
+    border-radius: 4px;
+    box-shadow: 0 0 0 6px rgba(90, 150, 230, 0.15);
+    scroll-margin-top: 24px;
+}
+.resource-date,
+.resource-list .resource-copy {
+    color: #6b7075;
+    font-size: 0.85em;
+}
+.resource-list .resource-copy {
+    margin: 0;
+}
+@media (prefers-color-scheme: dark) {
+    .resource-date,
+    .resource-list .resource-copy {
+        color: #9aa0a6;
+    }
+}
