@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <title>Variety Engineering: Cybernetics for the Agentic Era - Annie Vella</title>
+  <meta property="og:title" content="Variety Engineering: Cybernetics for the Agentic Era - Annie Vella" />
+  <meta name="twitter:title" content="Variety Engineering: Cybernetics for the Agentic Era - Annie Vella" />
+  <meta name="description" content="In my last post, I argued that more and more of what software engineers do now is a form of supervisory control, applied to software development. I call it supervisory engineering work: directing, evaluating and correcting the agents that write much of our code. I also argued that because it&rsquo;s a different job, the system around it needs redesigning. I ended with a question: what if we stopped thinking of the SDLC as a process we follow, and instead started thinking of it as a control system we build and supervise?">
+  <meta property="og:description" content="In my last post, I argued that more and more of what software engineers do now is a form of supervisory control, applied to software development. I call it supervisory engineering work: directing, evaluating and correcting the agents that write much of our code. I also argued that because it&rsquo;s a different job, the system around it needs redesigning. I ended with a question: what if we stopped thinking of the SDLC as a process we follow, and instead started thinking of it as a control system we build and supervise?">
+  <meta name="twitter:description" content="In my last post, I argued that more and more of what software engineers do now is a form of supervisory control, applied to software development. I call it supervisory engineering work: directing, …">
+  <meta name="author" content="Annie Vella"/>
+  <meta property="og:site_name" content="Annie Vella" />
+  <meta property="og:url" content="http://annievella.com/posts/variety-engineering/" />
+  <meta property="og:type" content="article" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="generator" content="Hugo 0.140.1">  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <link rel="stylesheet" href="/css/style.css" media="all" />
+  <link rel="stylesheet" href="/css/style-dark.css" media="all and (prefers-color-scheme: dark)" />
+
+  <link rel="stylesheet" href="/css/syntax.css" media="all" />
+  <link rel="stylesheet" href="/css/custom.css" media="all" />
+
+  <script src="/js/script.js"></script>
+  <script src="/js/custom.js"></script>
+  <script defer src="/fontawesome/all.min.js"></script>
+</head>
+
+<body>
+
+<header class="site-header">
+  <nav class="site-navi">
+    <h1 class="site-title"><a href="/">Annie Vella</a></h1>
+    <ul class="site-navi-items">
+      <li class="site-navi-item-blog"><a href="/posts/" title="Blog">Blog</a></li>
+      <li class="site-navi-item-speaking"><a href="/speaking/" title="Speaking">Speaking</a></li>
+      <li class="site-navi-item-publications"><a href="/publications/" title="Publications">Publications</a></li>
+      <li class="site-navi-item-resources"><a href="/resources/" title="Resources">Resources</a></li>
+      <li class="site-navi-item-about"><a href="/about/" title="About">About</a></li>
+    </ul>
+  </nav>
+</header>
+<hr class="site-header-bottom">
+
+  <div class="main" role="main">
+    <article class="article">
+      
+      
+      <h1 class="article-title">Variety Engineering: Cybernetics for the Agentic Era</h1>
+      
+      <hr class="article-title-bottom">
+      <ul class="article-meta">
+        
+        <li class="article-meta-date"><time>December 21, 2026</time></li>
+        
+      </ul>
+      
+      <p>In my <a href="https://annievella.com/posts/supervisory-engineering-work/">last post</a>, I argued that more and more of what software engineers do now is a form of supervisory control, applied to software development. I call it <em>supervisory engineering work</em>: directing, evaluating and correcting the agents that write much of our code. I also argued that because it&rsquo;s a different job, the system around it needs redesigning. I ended with a question: what if we stopped thinking of the SDLC as a process we follow, and instead started thinking of it as a control system we build and supervise?</p>
+<p><em>This post is a companion to the cybernetics part of my talk at <a href="https://yowconference.com/">YOW!</a> in Melbourne and Brisbane in December 2026, <a href="https://annievella.com/files/yow-australia-december-2026-the-wrong-side-of-the-equation.pdf">The Wrong Side of the Equation: Cybernetics for the Agentic Era</a> (slides).</em></p>
+<p>To explore that idea properly, we first need to understand what we mean by control. It&rsquo;s a word we use all the time in software - version control, quality control, being in control of a codebase - often without stopping to think about what it actually means. I think it matters more now than it has for a long time, because for many of us, it feels like we&rsquo;re losing it.</p>
+<h2 id="we-used-to-be-the-control-mechanism">We used to be the control mechanism</h2>
+<p>When we wrote code ourselves, we were in direct control of it. We took in requirements, usually as Jira tickets or product requirement documents, interpreted them, and changed the code to satisfy them. Then we got feedback from linters, static code analysis, tests, and code reviews done by our peers. All this feedback came back to us to interpret, and it often led to more changes. We were the ones closing the feedback loop, and in doing so, we were the control mechanism in the SDLC.</p>
+<p>Doing that work ourselves also helped us build a model of the system in our heads. We understood what we&rsquo;d built well enough to keep changing it, and to step in and fix it when something went wrong. That model is what let us <em>steer</em>, and keep our systems under control.</p>
+<p>Now agents write much of the code for us, and many of us have become so good at it that we generate far more than we, or our peers, could ever read. The feedback loop is still there, but it spins much faster now that we can automate so much of it, and we&rsquo;re still trying to be the ones who close it. It&rsquo;s no wonder so many engineers feel overwhelmed. The other consequence is harder to see: we no longer build that model in our heads in the same way. It&rsquo;s the loss of <a href="https://annievella.com/posts/supervisory-engineering-work/#the-out-of-the-loop-performance-problem">situation awareness</a> I wrote about in my last post. We can see that something changed, but we understand less and less of what it means, and it&rsquo;s hard to feel in control of a system you don&rsquo;t understand.</p>
+<p>I also don&rsquo;t think this is going to slow down. We&rsquo;ll keep automating, because automation brings speed and consistency. But once one part of the system runs at machine pace, the people around it can&rsquo;t keep up, and the pressure that puts on them pushes us to automate the next part too. Each step takes us a little further out of the loop.</p>
+<p>So we can&rsquo;t keep being the control mechanism, but we can&rsquo;t afford to lose control either. We need a new way to think about it, and that starts with understanding control better.</p>
+<h2 id="cybernetics">Cybernetics</h2>
+<p>To understand control better, I started digging, and found there&rsquo;s a whole science of it. It&rsquo;s called cybernetics.</p>
+<p>Whenever I mention cybernetics, I get some pretty funny looks. People ask whether it&rsquo;s something to do with sci-fi, or cyborgs, or maybe Star Trek. Turns out they&rsquo;re not entirely wrong - &lsquo;cyborg&rsquo; is short for &lsquo;cybernetic organism&rsquo;, a term <a href="https://web.mit.edu/digitalapollo/Documents/Chapter1/cyborgs.pdf">coined in 1960</a> for a paper on adapting humans to space travel. And as <a href="https://birgitta.info/">Birgitta Böckeler</a> pointed out, in <em>Star Trek: The Next Generation</em>, they called AI cybernetics. So there you go!</p>
+<p>The word actually comes from the ancient Greek <em>kybernḗtēs</em>, which means <em>steersman</em>. If that sounds familiar, it should - it&rsquo;s where Kubernetes gets its name, which is why its logo is a ship&rsquo;s wheel.</p>
+<p><a href="https://en.wikipedia.org/wiki/Norbert_Wiener">Norbert Wiener</a>, a mathematician at MIT, named the field in 1948, in a <a href="https://libraries.mit.edu/150books/2011/04/04/1948/">book of the same name</a>. During the Second World War he&rsquo;d worked on anti-aircraft defence, where the pilot, the gunner and the gun all had to be thought of as one big feedback loop. His big idea was that control works the same way in people and in machines, so you can study them together, as one system. Hence the book&rsquo;s subtitle: <em>control and communication in the animal and the machine</em>.</p>
+<p>My favourite story of how the field began comes from <a href="https://en.wikipedia.org/wiki/Stafford_Beer">Stafford Beer</a>, a British cybernetician who later took it into management. In a <a href="https://www.youtube.com/watch?v=akLE0doGikU">1991 lecture</a>, he describes how, in the early 1940s, scientists on wartime projects passed through Mexico City, which was neutral, and took to meeting at night. One of the things they talked about was how universities had divided the world into compartments: <em>&ldquo;this is called physics and this is called chemistry - so how do we know that God knows the difference between physics and chemistry, just because the university says so?&rdquo;</em></p>
+<p>That line took me straight back to a walk around campus with my dad, before I started university. &ldquo;Think about what the word university means, Annie,&rdquo; he said. &ldquo;You&rsquo;re not just here to learn about the things that interest you most, like maths and computers. The word university has the universe in it for a reason. Take the opportunity to learn about other subjects too.&rdquo; That thought really stuck with me, and I&rsquo;ve used it many times to encourage young students to make the most of their time at university.</p>
+<p>Back in Mexico City, the group wondered whether a subject had got lost <em>&ldquo;because it never had a label&rdquo;</em> - one that ran through every field, so it never got a school of its own. They came up with control. It meant something different to each of them: to an astrophysicist, gravity and the laws of motion; to a neurophysiologist, why you don&rsquo;t fall over. As Beer tells it, it took them more than a year to understand each other, and in the end they decided to examine control in its own right. That became cybernetics. Beer admits his dates are loose and that he&rsquo;s telling a story, but it&rsquo;s a good one.</p>
+<p>So what does control mean here? It means steering by feedback: you measure where you are, compare it with where you want to be, and correct. A system is in control when something keeps correcting it - in Beer&rsquo;s words, when <em>&ldquo;everything isn&rsquo;t absolutely going crazy - it&rsquo;s coherent in some sense&rdquo;</em>. A system is out of control when nothing is correcting it any more, and it can look perfectly calm while it drifts.</p>
+<p>Beer knew the word &lsquo;control&rsquo; had some negative connotations - as he put it in a <a href="https://www.youtube.com/watch?v=bpjZY3SbPGE&amp;t=1664s">later lecture</a>, to some people <em>&ldquo;the very word is like a red rag to a bull&rdquo;</em>, because it sounds like &lsquo;do this or else&rsquo;, so cyberneticians were careful with their definitions. The control cybernetics cares about is the steersman&rsquo;s kind.</p>
+<p>What we ultimately need to keep in control are the systems we build. We&rsquo;ve always built them alongside machines - compilers, CI pipelines, deployment tools - but now the machines can act on their own, and they&rsquo;re doing more and more of the building. If we let agents build our systems without a way to steer what&rsquo;s being built, we lose control of the systems themselves. Wiener&rsquo;s idea that people and machines can be studied as one system helps here, because the thing doing the building is now exactly that: a system of humans and agents working together.</p>
+<h2 id="variety">Variety</h2>
+<p>One of the central ideas in cybernetics is something called <a href="https://www.esrad.org.uk/resources/vsmg_2.2/variety.html">variety</a>. It was introduced by <a href="http://www.rossashby.info/">W. Ross Ashby</a>, a British psychiatrist and one of the early cyberneticians, in his 1956 book <a href="https://pespmc1.vub.ac.be/books/IntroCyb.pdf"><em>An Introduction to Cybernetics</em></a>. Variety is a measure of complexity - or put another way, it&rsquo;s the number of distinguishable states a system can be in.</p>
+<p>It can be a hard concept to grasp because it&rsquo;s so abstract, so let&rsquo;s make it concrete. A light switch can be on or off, so it has a variety of two. A traffic light can be red, amber or green, so it has a variety of three. Most systems can be in far more states than that, to the point where counting them is impractical or impossible. Think of an agent writing code - reading files, editing them, calling tools, using memory, taking a different path each time. Nobody could count its states. But the exact number matters less than being able to compare one system&rsquo;s variety with another&rsquo;s.</p>
+<h2 id="only-variety-can-absorb-variety">Only variety can absorb variety</h2>
+<p>When we say a system is under control, we mean something is regulating it. Ashby&rsquo;s second big contribution, in the same book, was the <a href="https://www.edge.org/response-detail/27150">Law of Requisite Variety</a>. He put it as <em>&ldquo;variety can destroy variety&rdquo;</em>, though it&rsquo;s more often quoted the way Stafford Beer put it: <em>&ldquo;ONLY variety absorbs variety&rdquo;</em>. To keep a system under control, the regulator needs at least as much variety as the system it&rsquo;s regulating, or it can&rsquo;t cope with all the states the system can be in.</p>
+<p>Now think about what AI agents are doing to software engineering. We&rsquo;re increasing variety in what we build: agents pull in new libraries and introduce patterns we may never have chosen ourselves, and we find ourselves working in languages and parts of the codebase we&rsquo;d never have touched before. And we&rsquo;re increasing variety in how we build: an agent can take any number of routes to the same change, and every team, sometimes every person in a team, has their own harness, configuration and workflow. Organisations have always generated variety, because every person in them generates it, but it could only grow as fast as you could hire. Now, as we actively encourage everyone to adopt AI and work with agents, each of those people generates far more of it, and that increase in variety is a side effect most organisations aren&rsquo;t planning for.</p>
+<p>In my Master&rsquo;s research, I found a <a href="https://annievella.com/posts/the-middle-loop/"><em>creation-to-verification shift</em></a>: as AI took on more of the creating, engineers shifted their focus towards verification-based tasks such as testing and reviewing. The Law of Requisite Variety helps explain why. Think of creation as the system and verification as the regulator. AI has massively amplified our ability to create, while our ability to verify has mostly stayed the same - it&rsquo;s still largely us, not least because we&rsquo;re still accountable for what we ship. Our shift in focus is an attempt to fill that gap ourselves.</p>
+<figure style="text-align: center;">
+  <img src="/images/yow-2026-the-equation-is-out-of-balance.png" alt="The Equation is Out of Balance - scales weighed down by creation, with verification far lighter" style="max-width: 85%;">
+  <figcaption>The Equation is Out of Balance - from my YOW! 2026 talk</figcaption>
+</figure>
+<p>When the two sides of the equation don&rsquo;t match, the excess variety has to go somewhere. It waits in review queues. Or it gets through - often rubber stamped by reviewers who can&rsquo;t keep up - and shows up later as anything from small, annoying bugs to incidents that turn into outages. Over time, it builds up as systems that nobody really understands, and nobody would want to be accountable for.</p>
+<p><a href="https://www.thoughtworks.com/profiles/d/dirk_lassig">Dirk Lässig</a> made a similar argument earlier this year in <a href="https://www.thoughtworks.com/insights/blog/generative-ai/cybernetics-and-human-on-the-loop-in-agentic-coding">Cybernetics and the &lsquo;human-on-the-loop&rsquo; in agentic coding</a>: <em>&ldquo;If we insist on being the &lsquo;human-in-the-loop&rsquo; for every single code change, we will become more than just a bottleneck; we&rsquo;ll become a fracture point.&rdquo;</em></p>
+<h2 id="a-hundred-quill-pens">A hundred quill pens</h2>
+<p>The problem itself isn&rsquo;t new. In his 1973 Massey Lectures for CBC radio, later published as a short book called <a href="https://www.cbc.ca/radio/ideas/the-1973-cbc-massey-lectures-designing-freedom-1.2946819"><em>Designing Freedom</em></a>, Stafford Beer pointed out that organisations were buying computers and using them <em>&ldquo;to do more elaborately exactly what was done before&rdquo;</em>. Then he described what happens next:</p>
+<blockquote class="large-quote" style="font-size: 1.5em; margin: 30px 40px 0 40px">The computer can generate untold variety; and all of this is pumped into a system originally designed to handle the output of a hundred quill pens. The institution's processes overfill, just as the crest of the wave overfills, and there is a catastrophic collapse.</blockquote>
+<p style="margin: 10px 40px 30px 40px; font-size: 0.8em;"><em>— Stafford Beer, Designing Freedom, CBC Massey Lectures, 1973</em></p>
+<p>I think exactly the same thing is happening in software engineering. This time it&rsquo;s AI that&rsquo;s generating untold variety, and all of it is being pumped into the SDLC, a process originally designed to handle the output of engineers typing code by hand. Our hands on the keyboard are the modern equivalent of Beer&rsquo;s hundred quill pens.</p>
+<p>Beer&rsquo;s diagnosis was that we were using computers <em>&ldquo;on the wrong side of the variety equation&rdquo;</em>. We used them <em>&ldquo;without regard to the proliferation of variety within the system, thereby effectively increasing it, and not, as they should be used, to amplify regulative variety&rdquo;</em>. Looking at software development today, with its huge review queues and cognitively overloaded engineers, I think we&rsquo;re making the same mistake with AI.</p>
+<h2 id="variety-engineering">Variety engineering</h2>
+<p>Over the last couple of years, we&rsquo;ve invented a whole series of new engineering disciplines: prompt engineering, context engineering, harness engineering, loop engineering, graph engineering. I&rsquo;ll own up to adding one myself, with <a href="https://annievella.com/posts/the-middle-loop/">supervisory engineering work</a>. And now I&rsquo;m going to tell you about <a href="https://doi.org/10.1002/sres.2964">variety engineering</a>. In my defence, I didn&rsquo;t make this one up. It comes from Stafford Beer, who was writing about it in the 1970s.</p>
+<p>Beer saw managing an organisation as, in large part, managing its variety. In <a href="https://www.wiley.com/en-us/shop/general-introductory-business-management/the-heart-of-enterprise-p-9780471948377"><em>The Heart of Enterprise</em></a> (1979), he describes a manager&rsquo;s job as having two halves that seem to pull against each other. The first is to constrain variety, so there&rsquo;s little enough of it to absorb and the organisation stays under control. But <em>&ldquo;every move we make that constrains complexity also blocks off opportunity&rdquo;</em>, so the second half is to encourage variety, because that&rsquo;s where options and opportunity come from. The job is to find the right balance between the two. In Beer&rsquo;s words, <em>&ldquo;The manager is a VARIETY ENGINEER&rdquo;</em>, and thinking about it this way <em>&ldquo;makes the whole set of processes deliberate, rather than haphazard&rdquo;</em>.</p>
+<p>Variety engineering comes down to two moves. You can attenuate the variety of the system, or you can amplify the variety of the regulator.</p>
+<figure style="text-align: center;">
+  <img src="/images/yow-2026-variety-engineering.png" alt="Variety Engineering - attenuate the system's variety, amplify the regulator's" style="max-width: 85%;">
+  <figcaption>Variety Engineering - from my YOW! 2026 talk</figcaption>
+</figure>
+<p>To attenuate creation, we put constraints on what can be built and how it&rsquo;s built: strongly typed languages, guardrails on which libraries an agent can use, conventions and reference architectures that narrow the ways a change can be made. To amplify verification, we automate more of the checking, with techniques like property-based testing and fuzzing that explore far more of the ways code could be wrong than hand-written examples can, and we turn quality gates such as linters and static analysis right up to their strictest. We also look for new ways to check what&rsquo;s been created, which is why I think our industry is starting to look seriously at <a href="https://annievella.com/posts/verification-without-inspection/">formal verification</a>.</p>
+<p>Formal verification is an interesting one, though. Our industry may be picking it up mainly as a better way to check, which in cybernetic terms makes it an amplifier of the regulator&rsquo;s variety. But it&rsquo;s one of the few approaches that works on both sides of the equation at once. To use it, you first have to write a precise specification, which constrains what can be created and attenuates the system&rsquo;s variety. Proving the code meets that specification then amplifies the regulator&rsquo;s variety, without relying so heavily on tests and on humans checking.</p>
+<h2 id="variety-engineers">Variety engineers</h2>
+<p>Variety engineering also gives us another way to think about where our roles are heading. When we started working with agents, many of us felt as though we&rsquo;d become managers of agents, an idea plenty of engineers dislike. But Beer described a manager&rsquo;s work as managing the variety that people in an organisation generate, and that feels a lot like what we&rsquo;re trying to do with agents.</p>
+<p>We&rsquo;ve already started doing this at the harness level. Birgitta Böckeler describes a harness in <a href="https://martinfowler.com/articles/exploring-gen-ai/harness-engineering.html">Harness engineering for coding agent users</a> as acting <em>&ldquo;like a cybernetic governor&rdquo;</em>, with guides that steer the agent before it acts and sensors that help it correct itself afterwards. So if you&rsquo;ve built one, congratulations! You&rsquo;ve already been doing a form of variety engineering. The SDLC is a level up: the whole system that turns intent into working software, from what gets specified to what reaches production. At that level, we need to engineer variety at every stage, and in how the stages feed back into each other.</p>
+<p>At AI Engineer New York in October, <a href="https://www.linkedin.com/in/zachlloyd/">Zach Lloyd</a> from Warp described <a href="https://www.youtube.com/watch?v=nKjPBAw_N_0&amp;t=415s">two types of engineers</a> who will use a software factory: factory engineers and product engineers. I made a similar split in my keynote at Web Directions AI Engineer in June, <a href="https://annievella.com/files/web-directions-ai-engineer-melbourne-june-2026-craft-in-the-time-of-agents.pdf">Craft in the Time of Agents</a>, calling the work harness-focused and domain-focused, though most engineers I know do both. The factory engineers are the variety engineers, deciding where the factory attenuates creation and where it amplifies verification. The product engineers do the supervisory engineering work I described in my last post, directing, evaluating and correcting the agents&rsquo; work, and variety engineering is what makes that possible. Without it, they&rsquo;re back to being the control mechanism, reading every diff.</p>
+<p>So whenever we build these systems - our harnesses, our software factories, our SDLC - or simply use AI in our own work, we need to ask which side of the equation we&rsquo;re amplifying, and at the very least, do it deliberately. Pointing AI at code generation amplifies the system&rsquo;s variety, and we can&rsquo;t keep doing that without attenuating it somewhere, or amplifying the regulator&rsquo;s variety to match. If we don&rsquo;t, as Beer warned, our processes will overfill, which is exactly what we&rsquo;re already seeing in the <a href="https://newsletter.pragmaticengineer.com/p/what-is-happening-with-code-reviews">code review bottleneck</a> that so many teams are struggling with. And in the worst case, it could lead to a catastrophic collapse.</p>
+<h2 id="building-control-in">Building control in</h2>
+<p>Which brings us back to where I started: a different job needs a different system around it. Adding AI to an SDLC designed for a world without it is precisely what organisations did with computers in the 1970s: they bolted them onto existing processes to do the same work, faster and more elaborately. And here we are, doing it again. Beer also thought the real reason organisations didn&rsquo;t point their computers at regulation was that <em>&ldquo;it would mean redesigning everything&rdquo;</em>, and I think that&rsquo;s exactly what we have to do now.</p>
+<p>Cybernetics gives us a way to make sense of what we&rsquo;ve been experiencing as AI changes how we work, while variety engineering gives us the language and the techniques to do something about it, deliberately. By working out where to attenuate the system&rsquo;s variety and where to amplify the regulator&rsquo;s, we can engineer control directly into the SDLC itself.</p>
+<p>I would never have found my way to cybernetics if I hadn&rsquo;t been trying to work out how to build systems that let us use AI to go faster and reach further while keeping things under control. Beer&rsquo;s <em>Designing Freedom</em> <a href="https://archive.org/details/DesigningFreedom_CBC_Lectures">lectures</a> served as my introduction to this field - fascinating, but quite hard to follow. The more time I&rsquo;ve spent reading and thinking about it, the more sense it all makes - and it feels <em>so relevant</em> to how we should be thinking about the future of software development.</p>
+<p>We keep asking what humans should focus on now that AI can do so much of the doing. I think part of the answer is to look beyond our own field, to disciplines like cybernetics, control engineering and human factors that have been studying control and automation for decades.</p>
+<p>It&rsquo;s time to boldly reimagine the SDLC with control at the centre. In my next post, I&rsquo;ll look at what that means in practice, by treating the SDLC as a control system we build and supervise.</p>
+<p><em>If you&rsquo;d like to learn more about cybernetics, <a href="https://cybsoc.org/">The Cybernetics Society</a> and <a href="https://neo-cybernetics.org/">Neo-Cybernetics</a> both have a wealth of resources, and I&rsquo;ve collected my favourites on my <a href="https://annievella.com/cybernetics/">cybernetics resources page</a>.</em></p>
+    </article>
+
+    
+
+
+    
+    <ul class="pager article-pager">
+      <li class="pager-newer pager-noitem">&lt; Newer</li>
+      <li class="pager-older">
+        <a href="/posts/supervisory-engineering-work/" data-toggle="tooltip" data-placement="top" title="Supervisory Engineering Work">Older &gt;</a>
+      </li>
+    </ul>
+    
+  </div>
+
+
+<div class="site-footer">
+  <div class="copyright">© 2023-2026 Annie Vella</div>
+  <ul class="site-footer-items">
+    <li class="site-footer-item-about"><a href="/about/" title="About">About</a></li>
+  </ul>
+  <div class="powerdby">
+    Powered by <a href="https://gohugo.io/">Hugo</a> and <a href="https://github.com/taikii/whiteplain">Whiteplain</a>
+  </div>
+</div>
+
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-STYW83D479"></script>
+      <script>
+        var doNotTrack = false;
+        if ( false ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-STYW83D479');
+        }
+      </script>
+
+</body>
+</html>
